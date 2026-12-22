@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner-ouricuri-open.jpg" alt="Ouricuri Open - Tecnologia no Sertão de Pernambuco" width="100%" />
+  <img src="./assets/banner-ouricuri-open.jpeg" alt="Ouricuri Open - Tecnologia no Sertão de Pernambuco" width="100%" />
 </div>
 
 <br />
